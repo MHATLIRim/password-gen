@@ -1,0 +1,82 @@
+/* === Styles globaux === */
+body {
+    font-family: 'Arial', 'Helvetica', sans-serif;
+    background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+/* === Cartes stylées === */
+.card {
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    padding: 20px;
+    margin: 20px;
+    width: 300px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Effet hover */
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* === Texte et titres === */
+.card h2 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    margin-top: 0;
+}
+
+.card p {
+    color: #666;
+    line-height: 1.5;
+}
+
+/* === Boutons (optionnel) === */
+.button {
+    background-color: #4a90e2;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.button:hover {
+    background-color: #357ABD;
+    transform: scale(1.05);
+}
+
+/* === Section output === */
+#output {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #1e1e1e;
+    color: #00ff99;
+    padding: 15px;
+    border-radius: 12px;
+    width: 80%;
+    max-width: 600px;
+    margin: 20px auto;
+    overflow-x: auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* === Responsive === */
+@media (max-width: 768px) {
+    .card {
+        width: 90%;
+    }
+
+    #output {
+        width: 95%;
+    }
+}
